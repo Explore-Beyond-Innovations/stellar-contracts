@@ -52,10 +52,9 @@ categories = ["no-std", "wasm"]
 version = "0.7.1"
 
 [workspace.dependencies]
-soroban-sdk = { version = "27.0.2", features = [
-    "experimental_spec_shaking_v2",
-] }
-soroban-poseidon = "27.0.0"
+soroban-sdk = { version = "28.0.0-rc.1" }
+# EBI fork of stellar/rs-soroban-poseidon on soroban-sdk 28 (protocol 28)
+soroban-poseidon = { git = "https://github.com/Explore-Beyond-Innovations/rs-soroban-poseidon.git", rev = "c1847afffdcc3a71d38ab1dbf4a816c59622a5ea" }
 proc-macro2 = "1.0"
 proptest = "1"
 quote = "1.0"
